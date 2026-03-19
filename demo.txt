@@ -1,0 +1,135 @@
+You are an expert AI software engineer. Build a **production-ready AI system called "Autonomous AI Research Scientist"** that can ingest scientific documents, build a knowledge graph, generate novel hypotheses, evaluate them, and produce structured reports.
+
+Generate a complete, modular Python project with clean architecture, best practices, and production readiness.
+
+---
+
+### 1. PROJECT REQUIREMENTS
+
+The system must:
+
+1. Ingest multi-format data:
+   - PDFs, CSVs, DOCX
+   - Extract text, tables, and metadata
+
+2. Build a semantic understanding layer:
+   - Generate embeddings using SentenceTransformers
+   - Store and query using FAISS
+
+3. Build and maintain a Knowledge Graph:
+   - Use RDFLib or NetworkX
+   - Extract entities and relationships from documents
+   - Support querying and updates
+
+4. Implement Hypothesis Generation:
+   - Use LLM (LLaMA / GPT-style)
+   - Generate novel scientific hypotheses from retrieved context
+   - Support batch generation for multiple topics
+
+5. Implement Hypothesis Evaluation:
+   - Score hypotheses based on:
+     - Novelty (embedding similarity vs existing docs)
+     - Relevance
+     - Logical consistency
+   - Return ranked hypotheses
+
+6. Automated Ingestion Pipeline:
+   - Monitor a folder for new documents
+   - Automatically update embeddings and knowledge graph
+
+7. Reporting System:
+   - Generate structured reports (PDF/HTML)
+   - Include:
+     - Hypotheses
+     - Supporting context
+     - Scores
+     - Knowledge graph insights
+
+8. REST API:
+   - Use FastAPI
+   - Endpoints:
+     - /ingest
+     - /generate_hypothesis
+     - /evaluate
+     - /report
+
+9. Interactive Dashboard:
+   - Use Streamlit or Gradio
+   - Features:
+     - Upload documents
+     - Enter research topic
+     - View generated hypotheses
+     - View scores and reports
+     - Explore knowledge graph
+
+10. Production Features:
+   - Logging (Python logging module)
+   - Caching (avoid recomputation)
+   - Config file (YAML/JSON)
+   - Error handling
+   - Modular reusable code
+
+---
+
+### 2. PROJECT STRUCTURE
+
+Create a clean structure:
+
+- docs/
+- models/
+- outputs/
+- scripts/
+    - ingestion.py
+    - preprocessing.py
+    - embeddings.py
+    - knowledge_graph.py
+    - hypothesis_gen.py
+    - hypothesis_eval.py
+    - report_gen.py
+    - api.py
+    - dashboard.py
+    - utils.py
+
+Also include:
+- requirements.txt
+- Dockerfile
+- README.md
+
+---
+
+### 3. IMPLEMENTATION DETAILS
+
+- Use SentenceTransformer for embeddings
+- Use FAISS for vector search
+- Use RDFLib or NetworkX for knowledge graph
+- Use HuggingFace Transformers for LLM
+- Use FPDF or HTML templates for report generation
+- Use FastAPI for backend
+- Use Streamlit for frontend
+
+---
+
+### 4. OUTPUT REQUIREMENTS
+
+Generate:
+
+1. Fully working Python scripts (modular and well-commented)
+2. Example dataset placeholders
+3. Example API requests
+4. Demo usage (CLI + dashboard)
+5. Dockerfile for deployment
+6. README with setup and usage instructions
+
+---
+
+### 5. QUALITY EXPECTATIONS
+
+- Code must be production-ready
+- Follow clean code principles
+- Include docstrings and comments
+- Avoid hardcoding paths
+- Make it scalable and extensible
+
+---
+
+Build this as a real-world system that could be used by researchers or enterprises.
